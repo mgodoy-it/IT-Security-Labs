@@ -125,8 +125,17 @@ baytech-example.com
 ### Overall Risk Rating: 
 Medium Risk
 
-
 ### Conclusion
 The investigation identified multiple indicators commonly associated with impersonation or misleading online activity. While no malicious actions were directly observed, the collected evidence suggests caution should be exercised when interacting with the account.
 
+<br/>
+
+### Sample Investigation Workflow
+1.	Identify a suspicious profile or entity.
+2.	Collect publicly available information.
+3.	Verify usernames and profile images.
+4.	Investigate related domains and email addresses.
+5.	Correlate findings from multiple sources.
+6.	Document evidence.
+7.	Produce an assessment and conclusion.
 
