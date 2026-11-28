@@ -65,6 +65,10 @@ Findings: Username appears on multiple platforms with inconsistent branding.
 > Identify reused, stock, or stolen profile image and Potential impersonation or misleading identity representation.
 
 
+# Step 4: Domain Intelligence
+
+Investigate domains associated with websites, emails, or social media profiles.
+
 
 
 
