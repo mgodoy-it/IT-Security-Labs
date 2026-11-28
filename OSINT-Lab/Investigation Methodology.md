@@ -42,6 +42,8 @@ Several indicators suggested the account warranted additional investigation:
 - Username correlation
 -	Public profile discovery
 
+Findings: Username appears on multiple platforms with inconsistent branding.
+
 ![OSINT](/images/bay3.png) 
 
 
