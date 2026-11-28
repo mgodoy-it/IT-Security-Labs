@@ -45,7 +45,7 @@
 Findings: Username appears on multiple platforms with inconsistent branding.
 
 LinkedIn
-✓ Found
+✗ Not Found
 
 Instagram
 ✓ Found
