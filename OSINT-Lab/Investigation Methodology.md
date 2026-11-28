@@ -140,3 +140,19 @@ The investigation identified multiple indicators commonly associated with impers
 6.	Document evidence.
 7.	Produce an assessment and conclusion.
 
+---
+
+## Tools Used
+
+### OSINT Tools
+•	Google Search
+•	Google Lens
+•	Bing Search
+•	WHOIS Lookup
+•	DNS Lookup
+•	Have I Been Pwned
+•	VirusTotal
+
+
+
+
