@@ -46,10 +46,9 @@ This repository contains hands-on labs and documentation focused on IT support, 
 
 ## Technologies Used
 - Splunk Enterprise
-- Windows Server
-- Active Directory
-- AWS IAM
-- Windows 10/11
+- Windows Server (Basic)
+- Active Directory (Basic)
+- AWS IAM 
 - Linux
 - PowerShell (Basic)
 
