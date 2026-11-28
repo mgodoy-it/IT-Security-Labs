@@ -1,6 +1,6 @@
 # Step 1: Profile Review
 
-The profile was examined for basic account information.
+### The profile was examined for basic account information.
 
 ## Observed Information
 
@@ -20,7 +20,7 @@ The profile was examined for basic account information.
 
 ## Initial Assessment
 
-Several indicators suggested the account warranted additional investigation:
+### Several indicators suggested the account warranted additional investigation:
 
 - Recently established online presence
 - Limited engagement activity
@@ -35,7 +35,7 @@ Several indicators suggested the account warranted additional investigation:
 
 # Step 2: Username Investigation
 
-## Research usernames across multiple online platforms and search engines.
+### Research usernames across multiple online platforms and search engines.
 
 ## Techniques include:
 -	Search engine analysis like https://usersearch.org/
@@ -53,7 +53,7 @@ Findings: Username appears on multiple platforms with inconsistent branding.
 
 # Step 3: Image Verification
 
-## Validate profile images using reverse-image search techniques.
+### Validate profile images using reverse-image search techniques.
 
 ## Tools may include:
 -	Google Lens
