@@ -65,17 +65,20 @@ Findings: Username appears on multiple platforms with inconsistent branding.
 > Identify reused, stock, or stolen profile image and Potential impersonation or misleading identity representation.
 
 
-# Step 4: Domain Intelligence
+# Step 4: Domain Registration Review
 
 ### Investigate domains associated with websites, emails, or social media profiles.
 
 ## Techniques include:
 -	WHOIS lookups
--	DNS analysis
-- Registration information review
+
+Domain Investigated: This is not a website, but only an example.
+
+  ![OSINT](/images/bay5.png) 
+
 
 > [!IMPORTANT]
-> Determine domain legitimacy and identify potential red flags.
+> Determine domain legitimacy and identify potential red flags and Requires additional verification before trust can be established.
 
 
 
