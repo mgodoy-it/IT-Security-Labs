@@ -31,7 +31,7 @@
 > [!IMPORTANT]
 > Identify indicators of suspicious or potentially fraudulent activity and Initial indicators warrant additional verification.
 
-
+<br/>
 
 # Step 2: Username Investigation
 
@@ -60,6 +60,7 @@ Facebook
 > [!IMPORTANT]
 > Determine whether the same identity appears elsewhere online and Identity attribution remains inconclusive.
 
+<br/>
 
 # Step 3: Image Verification
 
@@ -74,6 +75,7 @@ Facebook
 > [!IMPORTANT]
 > Identify reused, stock, or stolen profile image and Potential impersonation or misleading identity representation.
 
+<br/>
 
 # Step 4: Domain Registration Review
 
@@ -90,6 +92,7 @@ Domain Investigated:
 > [!IMPORTANT]
 > Determine domain legitimacy and identify potential red flags and Requires additional verification before trust can be established.
 
+<br/>
 
 # Step 5: Geolocation Analysis
 
@@ -107,7 +110,7 @@ Domain Investigated:
 > [!IMPORTANT]
 > Examine visible landmarks, road signs, building structures, terrain, vegetation, street layouts, and other environmental clues to narrow down the image's possible location. Cross-reference findings with mapping tools to verify the location when possible.
 
-
+<br/>
 
 # Step 6: Risk Assessment
 
