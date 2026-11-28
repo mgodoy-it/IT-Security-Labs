@@ -48,13 +48,11 @@ LinkedIn
 ✗ Not Found
 
 Instagram
-✓ Found
+✗ Not Found
 
 Facebook
-✗ Not Found
+✓ Found
 
-GitHub
-✗ Not Found
 
 ![OSINT](/images/bay3.png) 
 
