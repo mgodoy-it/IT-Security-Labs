@@ -22,7 +22,30 @@ This repository contains hands-on labs and documentation focused on IT support, 
 - Configured permissions and reviewed access controls.
 
 
+# Splunk SIEM (Log Analysis & Security Monitoring)
+
+- Uploaded and indexed log data in Splunk Enterprise.
+- Performed log analysis using Splunk Search Processing Language (SPL).
+- Investigated simulated web-based attacks including:
+  - SQL Injection
+  - Cross-Site Scripting (XSS)
+  - Directory Traversal
+  - Brute Force Attacks
+  - Session Hijacking
+  - Remote Code Execution (RCE)
+
+- Investigated simulated network-based attacks including:
+  - Port Scanning
+  - DDoS Activity
+  - SSH Brute Force Attempts
+  - DNS Tunneling
+  - Data Exfiltration
+
+- Documented searches, analysis methods, and screenshots for each lab exercise.
+
+
 ## Technologies Used
+- Splunk Enterprise
 - Windows Server
 - Active Directory
 - AWS IAM
@@ -33,3 +56,4 @@ This repository contains hands-on labs and documentation focused on IT support, 
 ## Notes
 - All labs were performed in a non-production environment for educational purposes.
 - No real user data, credentials, or proprietary information is included.
+- Projects are intended for educational and professional development purposes.
