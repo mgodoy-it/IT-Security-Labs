@@ -15,5 +15,4 @@ All activities are performed using publicly available information, sample data, 
 •	Perform image verification and reverse-image searches
 •	Document evidence and findings
 •	Produce risk assessments based on collected information
-<img width="468" height="407" alt="image" src="https://github.com/user-attachments/assets/f2b7d076-df5e-4f82-98a4-9aab998b24c1" />
 
