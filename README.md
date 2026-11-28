@@ -4,28 +4,32 @@ Hands-on IT support and cybersecurity labs and documentation
 
 # IT & Cybersecurity Labs
 
-This repository contains hands-on labs and documentation related to
-IT support, system administration, and cybersecurity fundamentals.
+This repository contains hands-on labs and documentation focused on IT support, system administration, and cybersecurity fundamentals.
 
-## Labs Included
-- Active Directory (User & Group Management)
-- Introduction to AWS Identity and Access Management (IAM)
-- Splunk SIEM (Basic Searches & Alerts) - In progress.
-- Intrusion detection and prevention - In progress.
-- Vulnerability Management - In progress.
-- Cyber Threat Intelligence - In progress.
-- OSINT - In progress.
+## Completed Labs
+
+# Active Directory - User & Group Management
+
+- Created and managed users, groups, and Organizational Units (OUs).
+- Configured password policies and account management settings.
+- Practiced user provisioning and access management in a lab environment.
 
 
+# AWS Identity and Access Management (IAM)
+
+- Created IAM users, groups, and roles.
+- Applied least-privilege access principles.
+- Configured permissions and reviewed access controls.
 
 
-## Tools & Technologies
+## Technologies Used
 - Windows Server
 - Active Directory
-- Splunk
+- AWS IAM
+- Windows 10/11
 - Linux
-- PowerShell (basic)
+- PowerShell (Basic)
 
 ## Notes
-- Labs are performed in a safe, non-production environment.
-- No real user data or credentials are included.
+- All labs were performed in a non-production environment for educational purposes.
+- No real user data, credentials, or proprietary information is included.
