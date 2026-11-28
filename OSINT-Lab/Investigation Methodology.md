@@ -152,6 +152,27 @@ The investigation identified multiple indicators commonly associated with impers
 -	Have I Been Pwned
 -	VirusTotal
 
+---
+
+## Skills Demonstrated
+-	Open-Source Intelligence (OSINT)
+-	Digital Footprint Analysis
+-	Social Media Investigation
+-	Email Investigation
+-	Domain Intelligence
+-	Threat Research
+- Risk Assessment
+-	Technical Documentation
+-	Evidence Collection
+-	Analytical Thinking
+
+---
+
+## Notes
+-	All investigations are conducted for educational purposes.
+-	No private, restricted, or unauthorized information is collected.
+-	No real credentials, personal data, or proprietary information are included.
+-	Activities comply with ethical OSINT principles and use only publicly available information.
 
 
 
