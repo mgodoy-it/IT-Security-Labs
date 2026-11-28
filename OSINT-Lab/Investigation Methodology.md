@@ -31,7 +31,7 @@ Several indicators suggested the account warranted additional investigation:
 > [!IMPORTANT]
 > Identify indicators of suspicious or potentially fraudulent activity.
 
-/br
+
 
 # Step 2: Username Investigation
 
