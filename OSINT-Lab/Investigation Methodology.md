@@ -67,7 +67,7 @@ Findings: Username appears on multiple platforms with inconsistent branding.
 
 # Step 4: Domain Intelligence
 
-Investigate domains associated with websites, emails, or social media profiles.
+### Investigate domains associated with websites, emails, or social media profiles.
 
 
 
