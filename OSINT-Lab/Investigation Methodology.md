@@ -2,7 +2,7 @@
 
 The profile was examined for basic account information.
 
-# Observed Information
+## Observed Information
 
 | Indicator | Observation |
 | --- | --- |
