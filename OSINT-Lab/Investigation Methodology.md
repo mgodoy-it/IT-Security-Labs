@@ -70,9 +70,9 @@ Findings: Username appears on multiple platforms with inconsistent branding.
 ### Investigate domains associated with websites, emails, or social media profiles.
 
 ## Techniques include:
-•	WHOIS lookups
-•	DNS analysis
-•	Registration information review
+-	WHOIS lookups
+-	DNS analysis
+- Registration information review
 
 > [!IMPORTANT]
 > Determine domain legitimacy and identify potential red flags.
