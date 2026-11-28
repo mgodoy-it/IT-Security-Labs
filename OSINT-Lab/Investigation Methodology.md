@@ -30,3 +30,18 @@ Several indicators suggested the account warranted additional investigation:
 
 > [!IMPORTANT]
 > Identify indicators of suspicious or potentially fraudulent activity.
+
+
+
+# Step 2: Username Investigation
+
+## Research usernames across multiple online platforms and search engines.
+
+## Techniques include:
+-	Search engine analysis
+- Username correlation
+-	Public profile discovery
+
+> [!IMPORTANT]
+> Determine whether the same identity appears elsewhere online.
+
