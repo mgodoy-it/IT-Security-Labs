@@ -72,7 +72,7 @@ Findings: Username appears on multiple platforms with inconsistent branding.
 ## Techniques include:
 -	WHOIS lookups
 
-Domain Investigated: This is not a website, but only an example.
+Domain Investigated: 
 
   ![OSINT](/images/bay5.png) 
 
