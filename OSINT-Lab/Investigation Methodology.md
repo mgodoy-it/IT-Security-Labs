@@ -38,9 +38,12 @@ Several indicators suggested the account warranted additional investigation:
 ## Research usernames across multiple online platforms and search engines.
 
 ## Techniques include:
--	Search engine analysis
+-	Search engine analysis like https://usersearch.org/
 - Username correlation
 -	Public profile discovery
+
+![OSINT](/images/bay3.png) 
+
 
 > [!IMPORTANT]
 > Determine whether the same identity appears elsewhere online.
