@@ -1,7 +1,3 @@
-# IT-Security-Labs
-Hands-on IT support and cybersecurity labs and documentation
-
-
 # IT & Cybersecurity Labs
 
 This repository contains hands-on labs and documentation focused on IT support, system administration, and cybersecurity fundamentals.
