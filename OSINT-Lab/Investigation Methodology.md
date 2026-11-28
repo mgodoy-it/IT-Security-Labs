@@ -29,7 +29,7 @@ Several indicators suggested the account warranted additional investigation:
 
 
 > [!IMPORTANT]
-> Identify indicators of suspicious or potentially fraudulent activity.
+> Identify indicators of suspicious or potentially fraudulent activity and Initial indicators warrant additional verification.
 
 
 
@@ -48,5 +48,5 @@ Findings: Username appears on multiple platforms with inconsistent branding.
 
 
 > [!IMPORTANT]
-> Determine whether the same identity appears elsewhere online.
+> Determine whether the same identity appears elsewhere online and Identity attribution remains inconclusive.
 
