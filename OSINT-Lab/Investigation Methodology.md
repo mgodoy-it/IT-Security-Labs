@@ -120,7 +120,7 @@ Domain Investigated:
 baytech-example.com
 
 ### Overall Risk Rating: 
- - Medium Risk
+Medium Risk
 
 
 ### Conclusion
