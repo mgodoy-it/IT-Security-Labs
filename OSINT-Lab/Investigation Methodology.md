@@ -50,3 +50,22 @@ Findings: Username appears on multiple platforms with inconsistent branding.
 > [!IMPORTANT]
 > Determine whether the same identity appears elsewhere online and Identity attribution remains inconclusive.
 
+
+# Step 3: Image Verification
+
+## Validate profile images using reverse-image search techniques.
+
+## Tools may include:
+-	Google Lens
+-	Bing Visual Search
+
+  ![OSINT](/images/bay4.png) 
+
+> [!IMPORTANT]
+> Identify reused, stock, or stolen profile image and Potential impersonation or misleading identity representation.
+
+
+
+
+
+
