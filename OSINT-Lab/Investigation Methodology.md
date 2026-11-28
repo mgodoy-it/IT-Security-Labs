@@ -145,13 +145,12 @@ The investigation identified multiple indicators commonly associated with impers
 ## Tools Used
 
 ### OSINT Tools
-•	Google Search
-•	Google Lens
-•	Bing Search
-•	WHOIS Lookup
-•	DNS Lookup
-•	Have I Been Pwned
-•	VirusTotal
+- Google Search
+-	Google Lens
+-	WHOIS Lookup
+-	DNS Lookup
+-	Have I Been Pwned
+-	VirusTotal
 
 
 
