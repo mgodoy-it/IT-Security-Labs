@@ -113,12 +113,11 @@ Domain Investigated:
 
 ## INVESTIGATION SUMMARY 
 
-Account:
+### Account:
 @baytech
 
-Domain:
+### Domain:
 baytech-example.com
-
 
 ### Overall Risk Rating: 
  - Medium Risk
