@@ -44,6 +44,18 @@
 
 Findings: Username appears on multiple platforms with inconsistent branding.
 
+LinkedIn
+✓ Found
+
+Instagram
+✓ Found
+
+Facebook
+✗ Not Found
+
+GitHub
+✗ Not Found
+
 ![OSINT](/images/bay3.png) 
 
 
