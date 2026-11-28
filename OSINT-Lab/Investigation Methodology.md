@@ -109,7 +109,22 @@ Domain Investigated:
 
 
 
+# Step 6: Risk Assessment
+
+## INVESTIGATION SUMMARY 
+
+Account:
+@baytech
+
+Domain:
+baytech-example.com
 
 
+### Overall Risk Rating: 
+ - Medium Risk
+
+
+### Conclusion
+The investigation identified multiple indicators commonly associated with impersonation or misleading online activity. While no malicious actions were directly observed, the collected evidence suggests caution should be exercised when interacting with the account.
 
 
