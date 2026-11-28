@@ -14,6 +14,9 @@ The profile was examined for basic account information.
 | Website | Included in profile | 
 
 
+![OSINT](/images/bay2.png) 
+
+
 ## Initial Assessment
 
 Several indicators suggested the account warranted additional investigation:
