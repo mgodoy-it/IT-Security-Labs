@@ -129,6 +129,7 @@ Medium Risk
 The investigation identified multiple indicators commonly associated with impersonation or misleading online activity. While no malicious actions were directly observed, the collected evidence suggests caution should be exercised when interacting with the account.
 
 <br/>
+----
 
 ### Sample Investigation Workflow
 1.	Identify a suspicious profile or entity.
