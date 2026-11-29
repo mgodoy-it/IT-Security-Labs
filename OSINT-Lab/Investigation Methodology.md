@@ -132,12 +132,12 @@ The investigation identified multiple indicators commonly associated with impers
 ---
 
 ### Sample Investigation Workflow
-1.Profile Review
-2.Username Investigation
-3.Image Verification
-4.Domain Registration Review
-5.Geolocation Analysis
-6.Risk Assessment
+1. Profile Review
+2. Username Investigation
+3. Image Verification
+4. Domain Registration Review
+5. Geolocation Analysis
+6. Risk Assessment
 
 ---
 
