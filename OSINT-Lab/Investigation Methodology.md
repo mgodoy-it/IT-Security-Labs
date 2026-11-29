@@ -135,7 +135,7 @@ The investigation identified multiple indicators commonly associated with impers
 1.Profile Review
 2.Username Investigation
 3.Image Verification
-4.Domain Review
+4.Domain Registration Review
 5.Geolocation Analysis
 6.Risk Assessment
 
