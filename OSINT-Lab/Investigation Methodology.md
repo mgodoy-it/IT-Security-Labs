@@ -126,8 +126,28 @@ baytech-example.com
 ### Overall Risk Rating: 
 Medium Risk
 
-### Conclusion
-The investigation identified multiple indicators commonly associated with impersonation or misleading online activity. While no malicious actions were directly observed, the collected evidence suggests caution should be exercised when interacting with the account.
+<br/>
+
+### Evidence Summary
+
+| Evidence | Status | Risk Indicator |
+| --- | --- | --- |
+| New Social Media Profile | Found | Medium |
+| Low Engagement | Found | Medium |
+| External Website | Found | Medium |
+| Profile Image Verification | Reviewed | Medium |
+| Domain Registration Analysis | Reviewed | Medium |
+| Geolocation Review | Reviewed | Low |
+
+<br/>
+
+### Analyst Conclusion
+
+The investigation identified multiple indicators that warrant additional verification before trust can be established.
+
+No evidence of malicious activity was directly observed; however, the combination of limited online presence, minimal engagement, recently established digital assets, and unverifiable branding increases overall risk.
+
+Based on the available evidence, the profile was assigned a Medium Risk rating and recommended for continued monitoring.
 
 
 ---
