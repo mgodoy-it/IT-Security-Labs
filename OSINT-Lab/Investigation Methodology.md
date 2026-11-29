@@ -106,7 +106,7 @@ Domain Investigated:
   ![OSINT](/images/bay6.1.png)
   ![OSINT](/images/bay6.2.png)
   
-** Can I verify where this image was actually taken?
+**Can I verify where this image was actually taken?**
 
 > [!IMPORTANT]
 > Examine visible landmarks, road signs, building structures, terrain, vegetation, street layouts, and other environmental clues to narrow down the image's possible location. Cross-reference findings with mapping tools to verify the location when possible.
