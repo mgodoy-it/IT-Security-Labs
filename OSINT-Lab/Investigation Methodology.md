@@ -132,13 +132,12 @@ The investigation identified multiple indicators commonly associated with impers
 ---
 
 ### Sample Investigation Workflow
-1.	Identify a suspicious profile or entity.
-2.	Collect publicly available information.
-3.	Verify usernames and profile images.
-4.	Investigate related domains and email addresses.
-5.	Correlate findings from multiple sources.
-6.	Document evidence.
-7.	Produce an assessment and conclusion.
+1.Profile Review
+2.Username Investigation
+3.Image Verification
+4.Domain Review
+5.Geolocation Analysis
+6.Risk Assessment
 
 ---
 
