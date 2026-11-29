@@ -118,13 +118,18 @@ Domain Investigated:
 ## INVESTIGATION SUMMARY 
 
 ### Account:
-@baytech
+  @baytech
 
 ### Domain:
-baytech-example.com
+  baytech-example.com
 
 ### Overall Risk Rating: 
-Medium Risk
+  Medium Risk
+
+### Confidence Level: 
+  Moderate
+
+Reason: Several indicators suggest additional verification is required; however, insufficient evidence exists to conclusively identify malicious intent.
 
 <br/>
 
