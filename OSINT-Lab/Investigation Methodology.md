@@ -175,16 +175,21 @@ Based on the available evidence, the profile was assigned a Medium Risk rating a
 ---
 
 ## Skills Demonstrated
--	Open-Source Intelligence (OSINT)
--	Digital Footprint Analysis
--	Social Media Investigation
--	Email Investigation
--	Domain Intelligence
--	Threat Research
+- Open-Source Intelligence (OSINT)
+- Social Media Investigation
+- Digital Footprint Analysis
+- Username Correlation
+- Image Verification
+- Visual Analysis
+- Geolocation Techniques
+- Domain Intelligence
+- Email Investigation
+- Threat Research
+- Correlation Analysis
 - Risk Assessment
--	Technical Documentation
--	Evidence Collection
--	Analytical Thinking
+- Evidence Collection
+- Technical Documentation
+- Analytical Thinking
 
 ---
 
