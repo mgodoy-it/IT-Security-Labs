@@ -100,8 +100,8 @@ Domain Investigated:
 
 ## Tools may include:
 - Google Maps
-- Google Earth
-- Google Street View
+- WHOIS
+- Username lookup
 
   ![OSINT](/images/bay6.1.png)
   ![OSINT](/images/bay6.2.png)
